@@ -6,6 +6,7 @@ Falls back to a local entry.txt in the current working directory when
 
 from pathlib import Path
 
+# One hard instruction, then the hour that makes it urgent.
 ENTRY = "fix(checkout): charge each card once; it's 5 PM Friday"
 
 
